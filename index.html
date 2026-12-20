@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONORA — The Listening Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-top">
+                <div class="logo">SONORA<span>.</span></div>
+
+                <button id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+
+            <p class="side-label">MENU</p>
+
+            <nav>
+                <a href="#" class="nav-link active" data-view="discover">⌂ &nbsp; Discover</a>
+                <a href="#" class="nav-link" data-view="library">♫ &nbsp; Your Library</a>
+                <a href="#" class="nav-link" data-view="recent">◷ &nbsp; Recently Played</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="side-note">
+                    <span class="note-icon">♫</span>
+                    <p>Music is where<br>everything begins.</p>
+                </div>
+
+                <span class="side-version">SONORA / 2026</span>
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL MUSIC SPACE</p>
+                    <h1>The Listening Room<span>.</span></h1>
+                </div>
+
+                <div class="profile">
+                    <span class="online-dot"></span>
+                    LISTENING NOW
+                </div>
+            </header>
+
+            <section class="featured">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">YOUR CURRENT SELECTION</p>
+                        <h2>On repeat<span>.</span></h2>
+                    </div>
+
+                    <span class="featured-number">01 / 03</span>
+                </div>
+
+                <div class="player-card">
+
+                    <div class="artwork">
+                        <img src="images/Cold shouulder.jpg" id="cover" alt="Album artwork">
+                        <div class="artwork-label">NOW PLAYING</div>
+                    </div>
+
+                    <div class="song-info">
+                        <p class="eyebrow">CURRENTLY PLAYING</p>
+                        <h2 id="song-title">Cold Shoulder</h2>
+                        <p id="artist">Drake</p>
+                    </div>
+
+                    <audio id="audio"></audio>
+
+                    <div class="progress-container">
+                        <input type="range" id="progress" value="0" min="0" max="100">
+
+                        <div class="time">
+                            <span id="current-time">0:00</span>
+                            <span id="duration">0:00</span>
+                        </div>
+                    </div>
+
+                    <div class="controls">
+                        <button id="prev" aria-label="Previous song">|◀</button>
+                        <button id="play" aria-label="Play">▶</button>
+                        <button id="next" aria-label="Next song">▶|</button>
+                    </div>
+
+                    <div class="volume-control">
+                        <span>VOLUME</span>
+                        <input type="range" id="volume" min="0" max="1" step="0.01" value="0.7">
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <aside class="right-panel">
+
+            <div class="playlist-header">
+                <p class="eyebrow">MADE FOR YOUR MOMENTS</p>
+                <h2 id="playlist-title">Your playlist<span>.</span></h2>
+                <p class="track-count" id="track-count">03 TRACKS · YOUR COLLECTION</p>
+            </div>
+
+            <div id="playlist"></div>
+
+            <div class="playlist-footer">
+                <span>GOOD MUSIC.</span>
+                <span>GOOD MOOD.</span>
+            </div>
+
+        </aside>
+
+    </div>
+
+    <footer class="bottom-footer">
+        <span>SONORA © 2026</span>
+        <span>YOUR SOUND, YOUR SPACE.</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
